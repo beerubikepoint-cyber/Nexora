@@ -22,8 +22,7 @@ jobs:
       - name: Extract project zip
         run: |
           unzip -q nexora-repo-ready.zip -d extracted
-          shopt -s dotglob
-          mv extracted/* .
+          cp -a extracted/. .
           rm -rf extracted nexora-repo-ready.zip
 
       - name: Set up JDK 21
